@@ -4,6 +4,11 @@ C exercises on pointers, strings, and arrays. The functions swap two integers th
 
 Completed as part of the Epitech Barcelona minor.
 
+## Techniques covered
+
+- Pointer-based swaps and in-place string reversal.
+- Array traversal and integer sorting.
+
 ## Build and run
 
 These exercises provide functions you can call from a small C test program. For example, call `my_sort_int_array()` with an integer array and its length.
